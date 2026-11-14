@@ -29,15 +29,15 @@ Khanxsoy siw 外來語. Kansou siw 外語.
 
 Lemma 是 chitwez 語彙素 ew 代表形式. Lemma mw siw headword. Headword 是辭典介面頂高 ew 顯示形式。
 
-### RUN
+### Run
 
 Lemma: run
 語形: run, runs, ran，running.
 
-### EAT
+### Eat
 
 語形: eat, eats, ate, eating
  
-### BOOK
+### Book
 
 語形: book，books.
