@@ -17,7 +17,6 @@
 | 學 | hakk | urhh |
 | 閒 | hanx | ingx |
 | 行 | hingx | kiannx |
-| 狹 | hiapp | uehh. ehh |
 | 後 | hiurz. hoz | auz |
 | 糊 | hox | kox |
 | 厚 | hoz | kauz |
@@ -40,11 +39,8 @@
 | 蛇 | siax | chuax |
 | 謝 | siaz | chiaz |
 | 少 | siauy | chiury |
-| 舌 | siett | chihh |
 | 鮮 | sien | cinn |
 | 續 | siok | suaw |
-| 松 | siongx | cingx |
-| 上 | siongz | chiunnz |
 | 象 | siongz | ciunnz |
 | 十 | sipp | chapp |
 | 手 | siuy | ciuy |
@@ -52,7 +48,6 @@
 | 飼 | suz | ciz|
 | 樹 | suz | ciuz |
 | 水 | suiy | chuiy |
-| 纏 | tienx | tinnx |
 | 重 | tiongx. tiongz | tingx. tangz |
 | 長 | tiongy. tiangy. tiongx. tiangx. | tngx. tiunny. tionny. |
 | 天 | thien | thinn |
