@@ -1,6 +1,7 @@
 # 音讀 kahf 訓讀
 
-漢字 uw 音讀 kahf 訓讀, 單語 uw 白話音 kahf 文讀音.
+音讀 (on'yomi) kahf 訓讀 (kun'yomi).
+文讀音 (literary reading) kahf 白話音 (colloquial reading).
 
 | 漢字 | 音讀 | 訓讀 |
 | --- | --- | --- |
